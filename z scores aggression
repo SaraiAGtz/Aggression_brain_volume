@@ -1,0 +1,61 @@
+#z scores aggression 
+
+library(readxl)
+library(dplyr)
+#library(writexl)
+
+# Cargar la base de datos
+df <- read_excel("C:/Users/sarav/Downloads/resident_intruder_conagr.xlsx")
+
+# Extraer y resumir variables por sujeto (RID)
+# Usamos group_by para aislar a cada rata y summarise para extraer sus valores
+df_resumen <- df %>%
+  group_by(RID) %>%
+  summarise(
+    # Extraemos la latencia del primer ataque
+    Latencia_s = sum(`Total duration (s)`[Behavior == "First attack"], na.rm = TRUE),
+    
+    # Sumamos el tiempo de todas las posturas ofensivas
+    Tiempo_Agresivo_s = sum(`Total duration (s)`[Behavior %in% c("Lateral attack", "Clinch attack", "Chase", "Keep down")], na.rm = TRUE),
+    
+    # Sumamos la frecuencia de mordidas
+    Mordidas = sum(`Total number of occurences`[Behavior == "Bites"], na.rm = TRUE)
+  ) %>%
+  ungroup()
+
+# Invertir la Latencia
+max_latencia <- max(df_resumen$Latencia_s, na.rm = TRUE)
+
+df_resumen <- df_resumen %>%
+  mutate(Latencia_Invertida = max_latencia - Latencia_s)
+
+# Estandarización y Cálculo del Índice
+# La función base scale() en R calcula automáticamente los Z-scores
+df_resumen <- df_resumen %>%
+  mutate(
+    Z_Latencia = as.numeric(scale(Latencia_Invertida)),
+    Z_Tiempo   = as.numeric(scale(Tiempo_Agresivo_s)),
+    Z_Mordidas = as.numeric(scale(Mordidas)),
+    
+    # Sumamos los Z-scores y los promediamos
+    Z_Score_Total = Z_Latencia + Z_Tiempo + Z_Mordidas,
+    Indice_Agresion = Z_Score_Total / 3
+  )
+
+# Clasificar por la mediana
+mediana_indice <- median(df_resumen$Indice_Agresion, na.rm = TRUE)
+
+df_resumen <- df_resumen %>%
+  mutate(
+    Clasificacion = ifelse(Indice_Agresion >= mediana_indice, "Agresiva", "No Agresiva")
+  ) %>%
+  arrange(desc(Indice_Agresion)) # Ordenamos a los sujetos del más al menos agresivo
+
+# See and export
+
+print("=== Resultados de Clasificación ===")
+print(df_resumen %>% select(RID, Latencia_s, Tiempo_Agresivo_s, Mordidas, Indice_Agresion, Clasificacion))
+
+# Save
+write_csv(df_resumen, "resultados_clasificacion_agresion.csv")
+cat("\nLos resultados se han guardado en 'resultados_clasificacion_agresion.csv'.\n")
