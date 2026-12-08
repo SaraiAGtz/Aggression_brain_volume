@@ -1,0 +1,181 @@
+RID	Observation date	Sex	Dominance 	Time budget start	Time budget stop	Time budget duration	Subject	Behavior	Modifiers	Total number of occurences	Total duration (s)	Duration mean (s)	Duration std dev	inter-event intervals mean (s)	inter-event intervals std dev	% of total length
+001	30:02.4	male	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	First attack		1	305.333	305.333	NA	NA	NA	100
+001	30:02.4	male	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Rearing		16	93.067	5.817	5.586	13.644	15.951	30.5
+001	30:02.4	male	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Move towards		2	4.866	2.433	0.754	10.3	NA	1.6
+001	30:02.4	male	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Lateral attack		0	0	NA	NA	NA	NA	0
+001	30:02.4	male	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Clinch attack		0	0	NA	NA	NA	NA	0
+001	30:02.4	male	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Chase		0	0	NA	NA	NA	NA	0
+001	30:02.4	male	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Social exploration		5	12.933	2.587	1.219	21.184	15.638	4.2
+001	30:02.4	male	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Ano-genital sniffing		3	11.6	3.867	0.921	95.684	28.544	3.8
+001	30:02.4	male	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Keep down		0	0	NA	NA	NA	NA	0
+001	30:02.4	male	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Upright posture		0	0	NA	NA	NA	NA	0
+001	30:02.4	male	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Inactivity/rest		0	0	NA	NA	NA	NA	0
+001	30:02.4	male	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Bites		0	NA	NA	NA	NA	NA	NA
+002	47:41.7	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	First attack		1	139.533	139.533	NA	NA	NA	48.8
+002	47:41.7	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Rearing		9	64.9	7.211	11.986	17.383	16.574	22.7
+002	47:41.7	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Move towards		0	0	NA	NA	NA	NA	0
+002	47:41.7	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Lateral attack		10	35.434	3.543	1.588	23.77	26.539	12.4
+002	47:41.7	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Clinch attack		0	0	NA	NA	NA	NA	0
+002	47:41.7	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Chase		1	2.133	2.133	NA	NA	NA	0.7
+002	47:41.7	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Social exploration		6	25.331	4.222	2.806	41.654	38.874	8.9
+002	47:41.7	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Ano-genital sniffing		4	9.232	2.308	1.299	50.089	46.726	3.2
+002	47:41.7	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Keep down		0	0	NA	NA	NA	NA	0
+002	47:41.7	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Upright posture		0	0	NA	NA	NA	NA	0
+002	47:41.7	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Inactivity/rest		3	9.668	3.223	3.041	26.183	36.04	3.4
+002	47:41.7	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Bites		3	NA	NA	NA	63.417	87.186	NA
+003	55:38.5	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	First attack		1	28.534	28.534	NA	NA	NA	9.3
+003	55:38.5	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Rearing		14	58.469	4.176	2.695	18.287	22.783	19.1
+003	55:38.5	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Move towards		0	0	NA	NA	NA	NA	0
+003	55:38.5	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Lateral attack		8	7.434	0.929	0.507	31.557	25.125	2.4
+003	55:38.5	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Clinch attack		7	16.533	2.362	1.207	42.8	28.248	5.4
+003	55:38.5	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Chase		0	0	NA	NA	NA	NA	0
+003	55:38.5	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Social exploration		3	10	3.333	3.453	122.8	63.545	3.3
+003	55:38.5	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Ano-genital sniffing		1	4.767	4.767	NA	NA	NA	1.6
+003	55:38.5	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Keep down		7	23.8	3.4	2.911	21.722	21.535	7.8
+003	55:38.5	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Upright posture		8	6.634	0.829	0.308	31.243	35.1	2.2
+003	55:38.5	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Inactivity/rest		0	0	NA	NA	NA	NA	0
+003	55:38.5	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Bites		1	NA	NA	NA	NA	NA	NA
+004	44:22.8	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	First attack		1	91.7	91.7	NA	NA	NA	30.2
+004	44:22.8	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Rearing		3	1.967	0.656	0.227	81.483	27.13	0.6
+004	44:22.8	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Move towards		2	1.567	0.784	0.448	9.533	NA	0.5
+004	44:22.8	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Lateral attack		2	2.367	1.183	0.542	117.333	NA	0.8
+004	44:22.8	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Clinch attack		2	1.567	0.783	0.26	37.733	NA	0.5
+004	44:22.8	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Chase		3	3.767	1.256	0.25	72.35	93.597	1.2
+004	44:22.8	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Social exploration		8	10.932	1.366	0.684	37.71	39.979	3.6
+004	44:22.8	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Ano-genital sniffing		20	34.002	1.7	0.735	13.921	12.656	11.2
+004	44:22.8	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Keep down		6	5.869	0.978	0.258	42.393	18.741	1.9
+004	44:22.8	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Upright posture		7	4.634	0.662	0.442	27.261	16.889	1.5
+004	44:22.8	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Inactivity/rest		21	199.966	9.522	8.214	5.152	4.018	65.9
+004	44:22.8	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Bites		2	NA	NA	NA	0.4	NA	NA
+005	09:28.8	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	First attack		1	43.433	43.433	NA	NA	NA	14.2
+005	09:28.8	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Rearing		1	0.634	0.634	NA	NA	NA	0.2
+005	09:28.8	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Move towards		2	1	0.5	0	46.567	NA	0.3
+005	09:28.8	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Lateral attack		1	1.767	1.767	NA	NA	NA	0.6
+005	09:28.8	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Clinch attack		1	1	1	NA	NA	NA	0.3
+005	09:28.8	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Chase		1	0.966	0.966	NA	NA	NA	0.3
+005	09:28.8	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Social exploration		16	35.067	2.192	1.315	16.878	16.12	11.5
+005	09:28.8	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Ano-genital sniffing		12	33.802	2.817	1.594	19.436	9.91	11.1
+005	09:28.8	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Keep down		11	18.033	1.639	0.766	21.843	22.086	5.9
+005	09:28.8	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Upright posture		15	22.203	1.48	0.808	16.986	33.957	7.3
+005	09:28.8	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Inactivity/rest		20	156.634	7.832	6.388	6.311	4.488	51.3
+005	09:28.8	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Bites		0	NA	NA	NA	NA	NA	NA
+006	15:19.1	male	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	First attack		1	39.231	39.231	NA	NA	NA	12.6
+006	15:19.1	male	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Rearing		1	0.5	0.5	NA	NA	NA	0.2
+006	15:19.1	male	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Move towards		0	0	NA	NA	NA	NA	0
+006	15:19.1	male	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Lateral attack		6	5.199	0.866	0.344	45.994	48.323	1.7
+006	15:19.1	male	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Clinch attack		1	0.533	0.533	NA	NA	NA	0.2
+006	15:19.1	male	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Chase		3	3.133	1.044	0.482	122.65	12.092	1
+006	15:19.1	male	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Social exploration		6	19.3	3.217	2.772	15.7	23.11	6.2
+006	15:19.1	male	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Ano-genital sniffing		11	30.133	2.739	1.793	24.847	21.005	9.7
+006	15:19.1	male	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Keep down		9	37.835	4.204	4.986	26.512	24.672	12.2
+006	15:19.1	male	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Upright posture		7	6.935	0.991	0.881	38.844	26.046	2.2
+006	15:19.1	male	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Inactivity/rest		14	165.543	11.825	11.422	10.559	11.374	53.2
+006	15:19.1	male	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Bites		6	NA	NA	NA	48.447	74.82	NA
+007	51:14.3	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	First attack		1	46.5	46.5	NA	NA	NA	0.2
+007	51:14.3	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Rearing		1	1.233	1.233	NA	NA	NA	0.4
+007	51:14.3	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Move towards		2	2.233	1.117	0.165	88.134	NA	0.7
+007	51:14.3	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Lateral attack		6	11.133	1.856	0.858	23.127	17.917	3.6
+007	51:14.3	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Clinch attack		0	0	NA	NA	NA	NA	0
+007	51:14.3	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Chase		0	0	NA	NA	NA	NA	0
+007	51:14.3	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Social exploration		29	88.521	3.052	1.996	7.907	7.653	28.4
+007	51:14.3	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Ano-genital sniffing		8	22.332	2.792	1.599	31.814	35.558	7.2
+007	51:14.3	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Keep down		5	5.768	1.154	0.56	32.641	47.95	1.8
+007	51:14.3	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Upright posture		2	3.5	1.75	1.814	35	NA	1.1
+007	51:14.3	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Inactivity/rest		27	152.766	5.658	5.856	6.058	4.923	49
+007	51:14.3	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Bites		2	NA	NA	NA	5.2	NA	NA
+008	56:30.1	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	First attack		1	189.599	189.599	NA	NA	NA	0.2
+008	56:30.1	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Rearing		3	4.166	1.389	1.433	13.167	14.001	1.4
+008	56:30.1	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Move towards		8	6.636	0.829	0.436	31.471	32.489	2.2
+008	56:30.1	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Lateral attack		6	5.834	0.972	0.557	41.067	53.232	2
+008	56:30.1	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Clinch attack		0	0	NA	NA	NA	NA	0
+008	56:30.1	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Chase		1	0.8	0.8	NA	NA	NA	0.3
+008	56:30.1	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Social exploration		24	67.296	2.804	2.341	9.847	8.951	22.5
+008	56:30.1	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Ano-genital sniffing		14	30.132	2.152	2.331	16.733	13.963	10.1
+008	56:30.1	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Keep down		10	37.135	3.714	3.733	27.281	19.668	12.4
+008	56:30.1	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Upright posture		23	22.899	0.996	0.906	11.65	13.07	7.7
+008	56:30.1	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Inactivity/rest		29	79.131	2.729	2.017	7.461	6.736	26.5
+008	56:30.1	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Bites		3	NA	NA	NA	14.784	20.247	NA
+009	13:21.7	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	First attack		1	78.366	78.366	NA	NA	NA	0
+009	13:21.7	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Rearing		4	3.334	0.834	0.516	81.267	73.174	1.1
+009	13:21.7	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Move towards		6	6.834	1.139	0.814	36.507	18.01	2.2
+009	13:21.7	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Lateral attack		4	1.267	0.317	0.103	64.144	110.149	0.4
+009	13:21.7	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Clinch attack		0	0	NA	NA	NA	NA	0
+009	13:21.7	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Chase		0	0	NA	NA	NA	NA	0
+009	13:21.7	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Social exploration		43	112.964	2.627	2.338	4.458	5.925	36.6
+009	13:21.7	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Ano-genital sniffing		19	37.522	1.975	1.579	14.624	17.038	12.2
+009	13:21.7	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Keep down		15	16.031	1.069	0.57	16.029	16.802	5.2
+009	13:21.7	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Upright posture		12	10.998	0.917	0.419	21.264	17.177	3.6
+009	13:21.7	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Inactivity/rest		37	89.1	2.408	2.447	5.927	5.37	28.9
+009	13:21.7	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Bites		0	NA	NA	NA	NA	NA	NA
+010	13:59.1	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	First attack		1	39.167	39.167	NA	NA	NA	12.6
+010	13:59.1	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Rearing		16	35.535	2.221	1.787	16.216	14.712	11.5
+010	13:59.1	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Move towards		20	9.333	0.467	0.36	14.29	14.397	3
+010	13:59.1	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Lateral attack		2	2.467	1.233	1.179	2.366	NA	0.8
+010	13:59.1	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Clinch attack		3	6.734	2.245	2.199	87.933	77.405	2.2
+010	13:59.1	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Chase		0	0	NA	NA	NA	NA	0
+010	13:59.1	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Social exploration		43	94.038	2.187	2.113	5.132	4.202	30.3
+010	13:59.1	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Ano-genital sniffing		13	17.064	1.313	0.993	20.961	22.524	5.5
+010	13:59.1	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Keep down		6	13.667	2.278	1.17	27.16	18.752	4.4
+010	13:59.1	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Upright posture		22	13.864	0.63	0.437	10.024	10.457	4.5
+010	13:59.1	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Inactivity/rest		29	54.131	1.867	2.934	9.045	7.687	17.5
+010	13:59.1	male	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Bites		0	NA	NA	NA	NA	NA	NA
+016	54:50.7	female	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	First attack		2	0.944	0.472	0.102	0.128	NA	0.3
+016	54:50.7	female	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Rearing		4	5.136	1.284	0.941	34.357	43.959	1.7
+016	54:50.7	female	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Move towards		19	11.761	0.619	0.293	12.762	14.991	3.9
+016	54:50.7	female	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Lateral attack		0	0	NA	NA	NA	NA	0
+016	54:50.7	female	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Clinch attack		0	0	NA	NA	NA	NA	0
+016	54:50.7	female	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Chase		0	0	NA	NA	NA	NA	0
+016	54:50.7	female	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Social exploration		43	101.776	2.367	2.489	4.169	4.86	34
+016	54:50.7	female	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Ano-genital sniffing		22	9.824	0.447	0.347	12.596	18.731	3.3
+016	54:50.7	female	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Keep down		0	0	NA	NA	NA	NA	0
+016	54:50.7	female	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Upright posture		9	4.416	0.491	0.404	31.398	39.439	1.5
+016	54:50.7	female	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Inactivity/rest		31	69.214	2.233	3.223	6.809	10.012	23.1
+016	54:50.7	female	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Bites		0	NA	NA	NA	NA	NA	NA
+017	17:56.5	female	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	First attack		1	51.2	51.2	NA	NA	NA	16.9
+017	17:56.5	female	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Rearing		7	8.032	1.147	0.944	16.584	28.144	2.6
+017	17:56.5	female	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Move towards		34	27.198	0.8	0.661	8.107	8.508	9
+017	17:56.5	female	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Lateral attack		0	0	NA	NA	NA	NA	0
+017	17:56.5	female	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Clinch attack		0	0	NA	NA	NA	NA	0
+017	17:56.5	female	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Chase		0	0	NA	NA	NA	NA	0
+017	17:56.5	female	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Social exploration		39	48.48	1.243	1.456	6.315	9.992	16
+017	17:56.5	female	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Ano-genital sniffing		11	9.41	0.855	0.599	27.993	43.13	3.1
+017	17:56.5	female	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Keep down		0	0	NA	NA	NA	NA	0
+017	17:56.5	female	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Upright posture		0	0	NA	NA	NA	NA	0
+017	17:56.5	female	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Inactivity/rest		49	131.624	2.686	2.903	3.321	3.943	43.3
+017	17:56.5	female	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Bites		8	NA	NA	NA	33.07	83.687	NA
+018	10:45.1	female	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	First attack		1	0.736	0.736	NA	NA	NA	0.2
+018	10:45.1	female	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Rearing		8	3.024	0.378	0.247	20.882	25.057	1
+018	10:45.1	female	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Move towards		40	18.078	0.452	0.316	7.008	9.708	5.9
+018	10:45.1	female	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Lateral attack		0	0	NA	NA	NA	NA	0
+018	10:45.1	female	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Clinch attack		0	0	NA	NA	NA	NA	0
+018	10:45.1	female	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Chase		0	0	NA	NA	NA	NA	0
+018	10:45.1	female	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Social exploration		55	89.634	1.63	1.606	3.825	5.115	29.5
+018	10:45.1	female	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Ano-genital sniffing		17	11.905	0.7	0.823	16.673	25.269	3.9
+018	10:45.1	female	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Keep down		2	2.144	1.072	1.222	1.12	NA	0.7
+018	10:45.1	female	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Upright posture		6	2.545	0.424	0.231	30.745	62.108	0.8
+018	10:45.1	female	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Inactivity/rest		50	60.703	1.214	1.021	4.738	6.147	19.9
+018	10:45.1	female	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Bites		0	NA	NA	NA	NA	NA	NA
+019	43:51.8	female	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	First attack		1	40.608	40.608	NA	NA	NA	13.4
+019	43:51.8	female	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Rearing		0	0	NA	NA	NA	NA	0
+019	43:51.8	female	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Move towards		3	2.592	0.864	0.231	52.168	1.459	0.9
+019	43:51.8	female	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Lateral attack		5	2.752	0.55	0.238	39.764	23.399	0.9
+019	43:51.8	female	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Clinch attack		14	28.321	2.023	2.544	16.328	16.442	9.3
+019	43:51.8	female	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Chase		2	2	1	0.464	28.272	NA	0.7
+019	43:51.8	female	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Social exploration		16	23.965	1.498	1.041	17.22	18.368	7.9
+019	43:51.8	female	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Ano-genital sniffing		20	38.704	1.935	1.472	13.564	17.041	12.7
+019	43:51.8	female	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Keep down		19	33.407	1.758	1.697	10.159	10.901	11
+019	43:51.8	female	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Upright posture		7	4.049	0.578	0.394	20.392	14.577	1.3
+019	43:51.8	female	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Inactivity/rest		29	104.706	3.611	3.163	6.406	5.677	34.4
+019	43:51.8	female	dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Bites		9	NA	NA	NA	34.734	35.434	NA
+020	55:14.2	female	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	First attack		1	13.264	13.264	NA	NA	NA	4.4
+020	55:14.2	female	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Rearing		16	13.549	0.847	0.669	19.134	17.259	4.5
+020	55:14.2	female	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Move towards		12	7.2	0.6	0.21	20.74	10.313	2.4
+020	55:14.2	female	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Lateral attack		0	0	NA	NA	NA	NA	0
+020	55:14.2	female	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Clinch attack		13	28.112	2.162	1.234	6.88	10.418	9.3
+020	55:14.2	female	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Chase		10	17.296	1.73	1.342	18.508	22.089	5.7
+020	55:14.2	female	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Social exploration		19	20.625	1.086	0.686	14.187	13.133	6.8
+020	55:14.2	female	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Ano-genital sniffing		6	8.047	1.341	0.46	53.498	51.806	2.7
+020	55:14.2	female	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Keep down		12	20.752	1.729	1.461	11.994	18.973	6.9
+020	55:14.2	female	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Upright posture		11	7.281	0.662	0.478	22.253	33.525	2.4
+020	55:14.2	female	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Inactivity/rest		20	88.558	4.428	5.212	10.399	15.484	29.3
+020	55:14.2	female	non_dominant	Limited to coded events	Limited to coded events	Limited to coded events	No focal subject	Bites		1	NA	NA	NA	NA	NA	NA
