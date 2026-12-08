@@ -1,0 +1,59 @@
+#z scores aggression 
+
+library(readxl)
+library(dplyr)
+#library(writexl)
+
+# dataset
+df <- read_excel("C:/Users/sarav/Downloads/resident_intruder_conagr.xlsx")
+
+
+df_resumen <- df %>%
+  group_by(RID) %>%
+  summarise(
+    # Extract latency of first atack
+    Latencia_s = sum(`Total duration (s)`[Behavior == "First attack"], na.rm = TRUE),
+    
+    # ofensive postures
+    Tiempo_Agresivo_s = sum(`Total duration (s)`[Behavior %in% c("Lateral attack", "Clinch attack", "Chase", "Keep down")], na.rm = TRUE),
+    
+    # bites frequency
+    Mordidas = sum(`Total number of occurences`[Behavior == "Bites"], na.rm = TRUE)
+  ) %>%
+  ungroup()
+
+# invert the latency
+max_latencia <- max(df_resumen$Latencia_s, na.rm = TRUE)
+
+df_resumen <- df_resumen %>%
+  mutate(Latencia_Invertida = max_latencia - Latencia_s)
+
+# Index
+df_resumen <- df_resumen %>%
+  mutate(
+    Z_Latencia = as.numeric(scale(Latencia_Invertida)),
+    Z_Tiempo   = as.numeric(scale(Tiempo_Agresivo_s)),
+    Z_Mordidas = as.numeric(scale(Mordidas)),
+    
+    #  Z-scores and means
+    Z_Score_Total = Z_Latencia + Z_Tiempo + Z_Mordidas,
+    Indice_Agresion = Z_Score_Total / 3
+  )
+
+# clasify the median
+mediana_indice <- median(df_resumen$Indice_Agresion, na.rm = TRUE)
+
+df_resumen <- df_resumen %>%
+  mutate(
+    Clasificacion = ifelse(Indice_Agresion >= mediana_indice, "Aggressive", "No Aggressive")
+  ) %>%
+  arrange(desc(Indice_Agresion)) 
+
+# See and export
+
+print("=== Resultados de Clasificación ===")
+print(df_resumen %>% select(RID, Latencia_s, Tiempo_Agresivo_s, Mordidas, Indice_Agresion, Clasificacion))
+
+# Save
+write_csv(df_resumen, "resultados_clasificacion_agresion.csv")
+cat("\nLos resultados se han guardado en 'resultados_clasificacion_agresion.csv'.\n")
